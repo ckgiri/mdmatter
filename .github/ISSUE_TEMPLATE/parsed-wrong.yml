@@ -1,0 +1,41 @@
+name: Front matter parsed wrong
+description: mdmatter reads front matter differently from js-yaml, gray-matter or your site generator, or throws for valid input.
+title: "Parsed wrong: "
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks! The smallest file that shows the problem makes this much faster to fix. Please remove any private data from it first."
+  - type: textarea
+    id: input
+    attributes:
+      label: The front matter
+      description: Paste the smallest Markdown file (or front matter block) that shows the problem, and say which tool made it, e.g. Hugo, Jekyll, Astro, Obsidian.
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What mdmatter returned
+      description: The error, or the data that came back.
+      render: js
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: If js-yaml, gray-matter or your site generator reads it differently, show what they return.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: mdmatter version
+      placeholder: e.g. 1.0.0
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime
+      placeholder: e.g. Node 22, Chrome 131, Bun 1.2

@@ -279,7 +279,7 @@ npm test
 
 ## Sponsors
 
-mdmatter is free and MIT-licensed, built and maintained in my spare time. If it saves you or your team time, please consider sponsoring. It pays for maintenance, security fixes and new features, and keeps the project independent.
+**Free and open source, MIT-licensed.** If this project saves you or your team time, sponsoring is the best way to give back. It funds maintenance, security fixes and new features across all my open-source packages, so they stay reliable, independent and free for everyone.
 
 <p>
   <a href="https://github.com/sponsors/ckgiri"><img src="https://img.shields.io/badge/Sponsor-ckgiri-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor ckgiri on GitHub"></a>
@@ -290,7 +290,7 @@ mdmatter is free and MIT-licensed, built and maintained in my spare time. If it 
 | **A company** | Your logo here, with a link to your site, and early answers on issues that affect you |
 | **An individual** | Your name here, and my thanks |
 
-Thank you to everyone who supports mdmatter. Your logo or name could be the first one here: [become a sponsor](https://github.com/sponsors/ckgiri).
+Thank you to everyone who supports this work. Your logo or name could be the first one here: [become a sponsor](https://github.com/sponsors/ckgiri).
 
 ## Changelog
 

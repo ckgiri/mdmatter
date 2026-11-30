@@ -21,7 +21,8 @@
   <a href="#supported-yaml">Supported YAML</a> ·
   <a href="#api">API</a> ·
   <a href="#options">Options</a> ·
-  <a href="#contributing">Contributing</a>
+  <a href="#contributing">Contributing</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 </div>
@@ -275,6 +276,21 @@ npm test
 ```
 
 [CONTRIBUTING.md](CONTRIBUTING.md) covers setup, the project layout and the rules that keep mdmatter reliable. Questions and ideas are welcome in [Discussions](https://github.com/ckgiri/mdmatter/discussions), and everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Sponsors
+
+mdmatter is free and MIT-licensed, built and maintained in my spare time. If it saves you or your team time, please consider sponsoring. It pays for maintenance, security fixes and new features, and keeps the project independent.
+
+<p>
+  <a href="https://github.com/sponsors/ckgiri"><img src="https://img.shields.io/badge/Sponsor-ckgiri-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor ckgiri on GitHub"></a>
+</p>
+
+| Sponsor as | You get |
+|---|---|
+| **A company** | Your logo here, with a link to your site, and early answers on issues that affect you |
+| **An individual** | Your name here, and my thanks |
+
+Thank you to everyone who supports mdmatter. Your logo or name could be the first one here: [become a sponsor](https://github.com/sponsors/ckgiri).
 
 ## Changelog
 
